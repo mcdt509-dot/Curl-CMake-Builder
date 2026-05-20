@@ -1,0 +1,6 @@
+{
+  "name": "Curl CMake Builder",
+  "description": "An interactive, beautiful manager and command generator to configure, customize, and generate CMake build configurations for libcurl and curl.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
